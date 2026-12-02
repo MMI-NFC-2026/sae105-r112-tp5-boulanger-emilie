@@ -7,24 +7,21 @@ img[data-full-img] {
 }
 
 #lightbox {
-    border: none;
-    padding: 0;
-    background: transparent;
 }
 
 #lightbox[open] {
-  animation: zoomIn 600ms;
+  animation: zoom 600ms;
 }
-@keyframes zoomIn {
+@keyframes zoom {
   from {
     transform: scale(0.1);
   }
 }
 
 dialog#lightbox::backdrop {
-  animation: _______ 3s;
+  animation: fade 3s;
 }
-@keyframes ________ {
+@keyframes fade {
   from {
     opacity: 0;
   }
